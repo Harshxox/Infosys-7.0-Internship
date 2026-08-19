@@ -8,7 +8,10 @@ celery_app = Celery(
     "billwise_worker",
     broker=os.getenv("REDIS_URL", "redis://localhost:6379/0"),
     backend=os.getenv("REDIS_URL", "redis://localhost:6379/0"),
-    include=['app.tasks.billing']  # <-- THIS FIXES THE ERROR
+    include=[
+    "app.tasks.billing",     # <-- THIS FIXES THE ERROR
+    "app.tasks.notifications",
+]  
 )
 
 celery_app.conf.update(
