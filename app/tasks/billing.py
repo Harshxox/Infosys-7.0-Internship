@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : billing.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Runs background billing tasks for subscription processing and renewal workflows.
+"""
+
 from datetime import datetime, timezone, timedelta
 from app.core.celery_app import celery_app
 

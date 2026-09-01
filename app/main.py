@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : main.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Creates and configures the FastAPI application entry point for the billing platform.
+"""
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 

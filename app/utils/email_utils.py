@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : email_utils.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Provides helper functions used across the billing platform.
+"""
+
 import io
 import html
 import logging

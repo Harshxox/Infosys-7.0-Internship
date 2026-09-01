@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : customer.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Defines the Pydantic validation models used by the API layer.
+"""
+
 from pydantic import BaseModel, EmailStr
 from typing import List, Optional
 from uuid import UUID

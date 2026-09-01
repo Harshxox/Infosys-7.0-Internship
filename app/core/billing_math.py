@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : billing_math.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Contains the shared billing rules and support services used across the application.
+"""
+
 from datetime import datetime, timezone, timedelta
 from sqlalchemy.orm import Session
 import app.models.core as models

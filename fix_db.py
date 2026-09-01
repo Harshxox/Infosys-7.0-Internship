@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : fix_db.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Provides the supporting workflow and maintenance functions for the billing platform.
+"""
+
 from app.database.connection import engine
 from app.models.core import Base
 from sqlalchemy import text

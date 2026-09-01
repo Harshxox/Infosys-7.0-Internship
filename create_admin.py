@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : create_admin.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Provides the supporting workflow and maintenance functions for the billing platform.
+"""
+
 from app.database.connection import SessionLocal
 from app.models.core import Customer
 from app.core.security import get_password_hash

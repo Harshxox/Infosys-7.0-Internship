@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : seed_test.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Provides the supporting workflow and maintenance functions for the billing platform.
+"""
+
 from datetime import datetime, timedelta, timezone
 from app.database.connection import SessionLocal
 import app.models.core as models

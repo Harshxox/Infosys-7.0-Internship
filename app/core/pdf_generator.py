@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : pdf_generator.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Contains the shared billing rules and support services used across the application.
+"""
+
 import io
 from datetime import datetime
 from reportlab.lib.pagesizes import LETTER

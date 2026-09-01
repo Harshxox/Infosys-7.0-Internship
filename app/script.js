@@ -1,6 +1,17 @@
+/*
+ * Project Name : Billing Platform
+ * File Name    : script.js
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Provides the browser-side logic for authentication and customer routing in the billing UI.
+ */
+
 // ==========================================
 // HELPER: DECODE JWT TOKEN & ROUTE USER
 // ==========================================
+/**
+ * Decodes a JWT payload and returns the user information embedded in the token.
+ */
 function parseJwt(token) {
     try {
         const base64Url = token.split('.')[1];
@@ -17,6 +28,12 @@ function parseJwt(token) {
 // 🚨 IMPORTANT: Change this to YOUR exact admin email address!
 const ADMIN_EMAIL = "harshdeep@admin.com"; 
 
+/**
+
+ * Routes an authenticated user to the correct dashboard based on their role.
+
+ */
+
 function routeUser(token) {
     const payload = parseJwt(token);
     if (payload && payload.sub === ADMIN_EMAIL) {
@@ -29,6 +46,9 @@ function routeUser(token) {
 // ==========================================
 // UI TOGGLE LOGIC
 // ==========================================
+/**
+ * Switches the authentication form between sign-in and sign-up modes.
+ */
 function toggleForms() {
     const signinForm = document.getElementById('signin-form');
     const signupForm = document.getElementById('signup-form');
@@ -130,6 +150,9 @@ document.getElementById('signin-form').addEventListener('submit', async (e) => {
 // ==========================================
 // GOOGLE AUTH LOGIC
 // ==========================================
+/**
+ * Handles Google authentication responses and redirects the user to the correct dashboard.
+ */
 async function handleGoogleLogin(response) {
     // Google hands us a secure JWT credential
     const googleToken = response.credential;

@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : test_billing_models.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Validates the core billing model behavior and database registration expectations.
+"""
+
 from app.database.base import Base
 from app.models import (
     AuditLog,

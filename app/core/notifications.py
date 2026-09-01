@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : notifications.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Contains the shared billing rules and support services used across the application.
+"""
+
 from sqlalchemy.orm import Session
 
 from app.models.core import Customer, Notification

@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : mock_gateway.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Exposes the API endpoints and request handlers used by the billing platform.
+"""
+
 from fastapi import APIRouter, BackgroundTasks
 from pydantic import BaseModel
 import random

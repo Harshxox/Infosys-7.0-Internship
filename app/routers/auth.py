@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : auth.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Defines the application routes and request handling logic for user and authentication flows.
+"""
+
 from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.orm import Session

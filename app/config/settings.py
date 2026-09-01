@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : settings.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Stores configuration values and environment settings for the application.
+"""
+
 from pydantic_settings import BaseSettings
 
 

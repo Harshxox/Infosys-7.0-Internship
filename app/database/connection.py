@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : connection.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Configures database connections, session management, and schema initialization.
+"""
+
 import os
 from dotenv import load_dotenv
 from sqlalchemy import create_engine

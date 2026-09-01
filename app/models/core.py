@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : core.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Defines the SQLAlchemy models that represent customers, plans, subscriptions, and billing records.
+"""
+
 from sqlalchemy import Column, Integer, String, Boolean, Float, DateTime, JSON, ForeignKey, Enum as SQLEnum
 from sqlalchemy.orm import relationship
 from sqlalchemy.sql import func

@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : clean_junk_plans.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Provides the supporting workflow and maintenance functions for the billing platform.
+"""
+
 from app.database.connection import SessionLocal
 import app.models.core as models
 

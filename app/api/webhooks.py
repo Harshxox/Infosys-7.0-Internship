@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : webhooks.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Exposes the API endpoints and request handlers used by the billing platform.
+"""
+
 from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, Request
 from sqlalchemy.orm import Session
 from pydantic import BaseModel

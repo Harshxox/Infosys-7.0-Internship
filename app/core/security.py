@@ -1,3 +1,11 @@
+"""
+ * Project Name : Billing Platform
+ * File Name    : security.py
+ * Authors      : Harshdeep Sharma, Anush Jowin A
+ * Date         : 28 August 2026
+ * Description  : Contains the shared billing rules and support services used across the application.
+"""
+
 from datetime import datetime, timedelta
 from typing import Optional
 from jose import jwt, JWTError
